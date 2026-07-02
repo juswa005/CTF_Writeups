@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "c620e00ba5e5ff4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3ea2c9a46a2af21",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52693f1269acb308",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Completed_CTFs/MultiCode.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "MultiCode"
+            }
+          },
+          {
+            "id": "16b2e556c5d222cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Completed_CTFs/MY GIT.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "MY GIT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dcc8f1017c332f4d",
+    "type": "split",
+    "children": [
+      {
+        "id": "857d228dcb1124ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2102abbfac639864",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b177e79111eb271a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0976b68a631822e3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "21de1c5a6a81d13d",
+    "type": "split",
+    "children": [
+      {
+        "id": "31d1eef138159cab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f850ea0f26fc58de",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c81942e603e709ab",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "115f90c3e223c96a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0744672d3907149d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4f5ede9669da9925",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "52693f1269acb308",
+  "lastOpenFiles": [
+    "02_Completed_CTFs/Piece by Piece.md",
+    "02_Completed_CTFs/bytemancy 2.md",
+    "02_Completed_CTFs/bytemancy 0.md",
+    "02_Completed_CTFs/Python Wrangling.md",
+    "02_Completed_CTFs/SUDO MAKE ME A SANDWITCH.md",
+    "02_Completed_CTFs/ping-cmd.md",
+    "02_Completed_CTFs/MY GIT.md",
+    "02_Completed_CTFs/bytemancy 1.md",
+    "02_Completed_CTFs/MultiCode.md",
+    "01_Active_CTFs/bytemancy 1.md",
+    "04_Templates/Web Exploitation.md",
+    "Untitled.md",
+    "02_Completed_CTFs/MY_GIT.md",
+    "04_Templates/Reverse Engineering.md",
+    "04_Templates/General.md",
+    "04_Templates/Binary Exploitation.md",
+    "04_Templates/Cryptography.md",
+    "04_Templates/Web%20Exploitation.md",
+    "04_Templates/Forensics.md",
+    "99_Attachments",
+    "04_Templates/WEB-Template.md",
+    "04_Templates/Untitled 4.md",
+    "04_Templates/Untitled 3.md",
+    "04_Templates/Untitled 2.md",
+    "04_Templates/Untitled 1.md",
+    "04_Templates/CTF-Template.md",
+    "04_Templates/BIN-Template.md",
+    "04_Templates",
+    "03_Cheatsheets",
+    "02_Completed_CTFs",
+    "01_Active_CTFs",
+    "picoCTF_writeups/99_Attachments",
+    "picoCTF_writeups/04_Templates",
+    "picoCTF_writeups/03_Cheatsheets",
+    "picoCTF_writeups/02_Completed_CTFs",
+    "picoCTF_writeups/01_Active_CTFs"
+  ]
+}

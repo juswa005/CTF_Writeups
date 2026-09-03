@@ -1,7 +1,7 @@
 ---
 title: "bytemancy 0"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 50
 difficulty: "Easy"
 status: "Solved"
@@ -27,7 +27,7 @@ date: "2026-06-30"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[app.py]`
@@ -40,7 +40,7 @@ cat app.py
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 
@@ -56,7 +56,7 @@ python -c "print('\x65'*3)"
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{pr1n74813_ch4r5_62006ed0}
 ```

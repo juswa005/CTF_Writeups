@@ -1,7 +1,7 @@
 ---
 title: "{{title}}"
 ctf: "CTF Name"
-category: "Web"
+category: "[[Web Exploitation]]"
 points: 
 difficulty: "Easy/Medium/Hard"
 status: "Solved/Unsolved"
@@ -30,7 +30,7 @@ date: "{{date}}"
 
 ---
 
-## 🛠️ Reconnaissance & Tech Stack
+##  Reconnaissance & Tech Stack
 
 ### 1. Technology Stack
 - **Frontend:** [e.g., React, Vue, Vanilla HTML/JS]
@@ -50,7 +50,7 @@ ffuf -u http://[target]/FUZZ -w /path/to/wordlist -mc 200,301,302
 
 ---
 
-## 🔍 Code Review & Vulnerability Analysis
+##  Code Review & Vulnerability Analysis
 
 > [!info] Code Snippet
 > Paste the vulnerable part of the source code (if source is provided).
@@ -65,7 +65,7 @@ ffuf -u http://[target]/FUZZ -w /path/to/wordlist -mc 200,301,302
 
 ---
 
-## 🚀 Exploitation
+##  Exploitation
 
 ### Step 1: Crafting the Payload
 - Explain the payload formulation:
@@ -96,14 +96,14 @@ print(r.text)
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 FLAG{your_flag_here}
 ```
 
 ---
 
-## 🛡️ Remediation
+##  Remediation
 - How to fix the vulnerability (e.g., use parameterized queries, sanitize inputs, use secure libraries):
 ```javascript
 // Secure Code Example
@@ -111,7 +111,7 @@ FLAG{your_flag_here}
 
 ---
 
-## 🧠 Key Learnings & Tools
+##  Key Learnings & Tools
 - [ ] Vulnerability behavior or bypass techniques discovered.
 - [ ] Tools used:
   - [Burp Suite](https://portswigger.net/burp)

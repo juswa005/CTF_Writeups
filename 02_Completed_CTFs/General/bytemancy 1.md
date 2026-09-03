@@ -1,7 +1,7 @@
 ---
 title: bytemancy 1
 ctf: picoCTF
-category: General
+category: "[[General]]"
 points: "100"
 difficulty: Easy
 status: Solved
@@ -27,7 +27,7 @@ date: 2026-06-30
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[app.py]`
@@ -40,7 +40,7 @@ cat app.py
 ```
 
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 *Detail what you observed and what led to the solution. Use screenshots or code blocks.*
@@ -59,19 +59,19 @@ python3 -c 'print("e"*1751)'
 ### Step 3: Connect to the netcat link
 *In the netcat link, it is asking for the ASCII DECIMAL 101 1751 times*
 ```python
-⊹──────[ BYTEMANCY-1 ]──────⊹
-☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐
+⊹[ BYTEMANCY-1 ]⊹
+
 
 Send me ASCII DECIMAL 101 1751 times, side-by-side, no space.
 
-☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐
-⊹─────────────⟡─────────────⊹
+
+⊹⊹
 ==> (input here)
 ```
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{h0w_m4ny_e's???_0c1ad83a}
 ```

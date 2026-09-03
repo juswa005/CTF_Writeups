@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e3ea2c9a46a2af21",
+        "id": "8cba6c23d9660c16",
         "type": "tabs",
         "children": [
           {
-            "id": "52693f1269acb308",
+            "id": "521c35bc26b1d824",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Completed_CTFs/MultiCode.md",
+                "file": "02_Completed_CTFs/General/BANDIT4.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "MultiCode"
-            }
-          },
-          {
-            "id": "16b2e556c5d222cf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02_Completed_CTFs/MY GIT.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "MY GIT"
+              "title": "BANDIT4"
             }
           }
         ]
@@ -48,19 +34,6 @@
         "id": "857d228dcb1124ec",
         "type": "tabs",
         "children": [
-          {
-            "id": "2102abbfac639864",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
-            }
-          },
           {
             "id": "b177e79111eb271a",
             "type": "leaf",
@@ -83,12 +56,31 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "49229a4651f65aaf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -195,35 +187,37 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "52693f1269acb308",
+  "active": "521c35bc26b1d824",
   "lastOpenFiles": [
-    "02_Completed_CTFs/Piece by Piece.md",
-    "02_Completed_CTFs/bytemancy 2.md",
-    "02_Completed_CTFs/bytemancy 0.md",
-    "02_Completed_CTFs/Python Wrangling.md",
-    "02_Completed_CTFs/SUDO MAKE ME A SANDWITCH.md",
-    "02_Completed_CTFs/ping-cmd.md",
-    "02_Completed_CTFs/MY GIT.md",
-    "02_Completed_CTFs/bytemancy 1.md",
-    "02_Completed_CTFs/MultiCode.md",
-    "01_Active_CTFs/bytemancy 1.md",
-    "04_Templates/Web Exploitation.md",
+    "02_Completed_CTFs/General/Piece by Piece.md",
+    "02_Completed_CTFs/General/BANDIT4.md",
+    "02_Completed_CTFs/General/BANDIT3.md",
+    "02_Completed_CTFs/General/BANDIT2.md",
+    "02_Completed_CTFs/General/BANDIT1.md",
+    "02_Completed_CTFs/General/BANDIT0.md",
+    "02_Completed_CTFs/General/bytemancy 0.md",
+    "02_Completed_CTFs/Web Exploitation/test.md",
+    "02_Completed_CTFs/Web Exploitation/NATAS1.md",
+    "04_Templates/General Template.md",
+    "04_Templates/Reverse Engineering Template.md",
+    "04_Templates/Forensics Template.md",
+    "04_Templates/Cryptography Template.md",
+    "04_Templates/Binary Exploitation Template.md",
+    "04_Templates/Web Exploitation Template.md",
     "Untitled.md",
-    "02_Completed_CTFs/MY_GIT.md",
-    "04_Templates/Reverse Engineering.md",
-    "04_Templates/General.md",
-    "04_Templates/Binary Exploitation.md",
-    "04_Templates/Cryptography.md",
-    "04_Templates/Web%20Exploitation.md",
-    "04_Templates/Forensics.md",
+    "02_Completed_CTFs/Web Exploitation/a.md",
+    "02_Completed_CTFs/Web Exploitation/NATAS0.md",
+    "02_Completed_CTFs/General/General.md",
+    "Untitled.canvas",
+    "02_Completed_CTFs/Web Exploitation/NATAS2.md",
+    "02_Completed_CTFs/Web Exploitation/Web Exploitation.md",
+    "NATAS1.md",
+    "Untitled.base",
+    "2026-08-31.md",
+    "02_Completed_CTFs/General/SUDO MAKE ME A SANDWITCH.md",
+    "02_Completed_CTFs/General/ping-cmd.md",
+    "02_Completed_CTFs/General/MY GIT.md",
     "99_Attachments",
-    "04_Templates/WEB-Template.md",
-    "04_Templates/Untitled 4.md",
-    "04_Templates/Untitled 3.md",
-    "04_Templates/Untitled 2.md",
-    "04_Templates/Untitled 1.md",
-    "04_Templates/CTF-Template.md",
-    "04_Templates/BIN-Template.md",
     "04_Templates",
     "03_Cheatsheets",
     "02_Completed_CTFs",
@@ -231,7 +225,6 @@
     "picoCTF_writeups/99_Attachments",
     "picoCTF_writeups/04_Templates",
     "picoCTF_writeups/03_Cheatsheets",
-    "picoCTF_writeups/02_Completed_CTFs",
-    "picoCTF_writeups/01_Active_CTFs"
+    "picoCTF_writeups/02_Completed_CTFs"
   ]
 }

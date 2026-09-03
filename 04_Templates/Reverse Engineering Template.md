@@ -1,7 +1,7 @@
 ---
 title: "{{title}}"
 ctf: "CTF Name"
-category: "Reverse Engineering"
+category: "[[Reverse Engineering]]"
 points: 
 difficulty: "Easy/Medium/Hard"
 status: "Solved/Unsolved"
@@ -30,7 +30,7 @@ date: "{{date}}"
 
 ---
 
-## 🔍 Initial Inspection
+##  Initial Inspection
 
 ### 1. File Properties
 ```bash
@@ -46,7 +46,7 @@ file [filename]
 
 ---
 
-## 🧠 Static Analysis
+##  Static Analysis
 
 ### Program Workflow
 - **Entry Point:** Describe entry point behaviors.
@@ -61,7 +61,7 @@ file [filename]
 
 ---
 
-## ⚙️ Dynamic Analysis & Debugging
+##  Dynamic Analysis & Debugging
 *Describe dynamic investigations (e.g., GDB, x64dbg, Frida, IDA Debugger).*
 
 - **Breakpoints set at:**
@@ -73,7 +73,7 @@ file [filename]
 
 ---
 
-## 🐍 Solver Script
+##  Solver Script
 
 > [!tip] Solution Strategy
 > - [ ] Reverse the key operations mathematically
@@ -91,14 +91,14 @@ from z3 import *
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 FLAG{your_flag_here}
 ```
 
 ---
 
-## 🧠 Key Learnings & Tools
+##  Key Learnings & Tools
 - [ ] New reversing tricks or obfuscation techniques bypassed.
 - [ ] Tools used:
   - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) / [IDA Pro](https://hex-rays.com/)

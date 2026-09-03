@@ -1,7 +1,7 @@
 ---
 title: "{{title}}"
 ctf: "CTF Name"
-category: "Forensics"
+category: "[[Forensics]]"
 points: 
 difficulty: "Easy/Medium/Hard"
 status: "Solved/Unsolved"
@@ -27,7 +27,7 @@ date: "{{date}}"
 
 ---
 
-## 🔍 Initial Triage & Metadata
+##  Initial Triage & Metadata
 
 ### 1. File Details
 - **File Name:** `[filename]`
@@ -48,7 +48,7 @@ strings [filename] | grep -iE "flag|ctf"
 
 ---
 
-## 🔬 In-Depth Investigation
+##  In-Depth Investigation
 
 ### Category-Specific Analysis
 
@@ -87,21 +87,21 @@ steghide extract -sf [image.jpg]
 
 ---
 
-## 💡 Solution Steps
+##  Solution Steps
 1. **Step 1:** Describe how the clue was discovered.
 2. **Step 2:** Describe how the artifact was extracted/decrypted.
 3. **Step 3:** Show the final command/script used.
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 FLAG{your_flag_here}
 ```
 
 ---
 
-## 🧠 Key Learnings & Tools
+##  Key Learnings & Tools
 - [ ] What metadata field or artifact behavior did I learn?
 - [ ] Tools used:
   - [Volatility 3](https://github.com/volatilityfoundation/volatility3)

@@ -1,7 +1,7 @@
 ---
 title: "Python Wrangling"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 
 difficulty: "Easy"
 status: "Solved"
@@ -26,7 +26,7 @@ date: "2026-07-01"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[ende.py, flag.txt.en, password.txt]`
@@ -40,7 +40,7 @@ Usage: ende.py (-e/-d) [file]
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 
@@ -57,7 +57,7 @@ Please enter the password:720b6ad346f84cd483c60c7464dd95d4
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{4p0110_1n_7h3_h0us3_9c5f9bcf}
 ```

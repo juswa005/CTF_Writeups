@@ -1,7 +1,7 @@
 ---
 title: "bytemancy 2"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 
 difficulty: "Easy"
 status: "Solved"
@@ -27,7 +27,7 @@ date: "2026-07-01"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[app.py]`
@@ -40,13 +40,13 @@ import sys
 
 while(True):
   try:
-    print('⊹──────[ BYTEMANCY-2 ]──────⊹')
-    print("☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐")
+    print('⊹[ BYTEMANCY-2 ]⊹')
+    print("")
     print()
     print('Send me the HEX BYTE 0xFF 3 times, side-by-side, no space.')
     print()
-    print("☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐☉⟊☽☈⟁⧋⟡☍⟐")
-    print('⊹─────────────⟡─────────────⊹')
+    print("")
+    print('⊹⊹')
     print('==> ', end='', flush=True)
     user_input = sys.stdin.buffer.readline().rstrip(b"\n")
     if user_input == b"\xff\xff\xff":
@@ -64,7 +64,7 @@ while(True):
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 
@@ -80,7 +80,7 @@ while(True):
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{3ff5_4_d4yz_fa2f490f}
 ```

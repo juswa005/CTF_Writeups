@@ -1,7 +1,7 @@
 ---
 title: "SUDO MAKE ME A SANDWITCH"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 50
 difficulty: "Easy"
 status: "Solved"
@@ -27,7 +27,7 @@ date: "2026-06-30"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Link: [Challenge URL](http://example.com)
@@ -42,7 +42,7 @@ flag.txt
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 > [!info] Observations
@@ -74,14 +74,14 @@ User ctf-player may run the following commands on challenge:
 ```
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{ju57_5ud0_17_f6cc9dec}
 ```
 
 ---
 
-## 🧠 Key Learnings & Takeaways
+##  Key Learnings & Takeaways
 - [ ] What did I learn from this challenge?
 - [ ] Are there specific tools/commands to remember?
   - `tool --flag` (brief description of command)

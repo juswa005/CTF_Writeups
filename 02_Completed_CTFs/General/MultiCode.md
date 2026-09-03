@@ -1,7 +1,7 @@
 ---
 title: "MultiCode"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 200
 difficulty: "Easy"
 status: "Solved"
@@ -25,7 +25,7 @@ date: "2026-06-30"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[message.txt]`
@@ -38,7 +38,7 @@ cat message.txt
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 
@@ -59,7 +59,7 @@ I used cyberchef to decrypt the layered encryption following this order:
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{nested_enc0ding_ffbbbf57}
 ```

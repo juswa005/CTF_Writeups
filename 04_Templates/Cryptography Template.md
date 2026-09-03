@@ -1,7 +1,7 @@
 ---
 title: "{{title}}"
 ctf: "CTF Name"
-category: "Crypto"
+category: "[[Cryptography]]"
 points: 
 difficulty: "Easy/Medium/Hard"
 status: "Solved/Unsolved"
@@ -30,7 +30,7 @@ date: "{{date}}"
 
 ---
 
-## 📐 Mathematical Analysis & Vulnerability
+##  Mathematical Analysis & Vulnerability
 
 ### Given Parameters
 - $N$ (Modulus) = `value`
@@ -46,7 +46,7 @@ date: "{{date}}"
 
 ---
 
-## 🚀 Solver Script
+##  Solver Script
 
 > [!tip] Solution Strategy
 > 1. Factorize $N$ using [factordb.com](https://factordb.com) or custom methods.
@@ -80,14 +80,14 @@ c = ...
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 FLAG{your_flag_here}
 ```
 
 ---
 
-## 🧠 Key Learnings & Tools
+##  Key Learnings & Tools
 - [ ] Cryptographic concepts or attacks learned.
 - [ ] Tools & Libraries used:
   - [PyCryptodome](https://pycryptodome.readthedocs.io/)

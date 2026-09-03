@@ -1,7 +1,7 @@
 ---
 title: "Piece by Piece"
 ctf: "picoCTF"
-category: "General"
+category: "[[General]]"
 points: 50
 difficulty: "Easy"
 status: "Solved/Unsolved"
@@ -27,7 +27,7 @@ date: "2026-06-30"
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Attachment name: `[part_aa, part_ab, part_ac, part_ad, part_ae]`
@@ -50,7 +50,7 @@ Hint:
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 
@@ -71,7 +71,7 @@ Hint:
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{z1p_and_spl1t_f1l3s_4r3_fun_4e5c49a8}
 ```

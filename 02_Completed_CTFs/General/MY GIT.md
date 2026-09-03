@@ -1,7 +1,7 @@
 ---
 title: MY GIT
 ctf: picoCTF
-category: General
+category: "[[General]]"
 points: "50"
 difficulty: Easy
 status: Solved
@@ -25,7 +25,7 @@ date: 2026-06-30
 
 ---
 
-## 🔍 Initial Triage & Recon
+##  Initial Triage & Recon
 
 ### 1. Challenge Source / Attachments
 - Link: [Challenge URL](https://learn.cylabacademy.org/library)
@@ -35,14 +35,14 @@ date: 2026-06-30
 - Running basic commands or initial observations:
 ```bash
 # The repo only have 1 file, and its only the README
-❯ ls
+ ls
 README.md
 
 ```
 
 ---
 
-## 💡 Solution Path
+##  Solution Path
 
 ### Step 1: Analysis
 *Detail what you observed and what led to the solution. Use screenshots or code blocks.*
@@ -51,7 +51,7 @@ README.md
 > - After using 'cat' command to read the README.md, there is a clue inside.
 ```bash
 
-❯ cat README.md
+ cat README.md
 
 If you want the flag, make sure to push the flag!
 
@@ -65,12 +65,12 @@ GOOD LUCK!
 > - Knowing that only a specific username and email address can push to show the flag I did the command below.
 
 ```bash
-❯ git commit --author="root <root@picoctf>" -m "ctf commit message"
+ git commit --author="root <root@picoctf>" -m "ctf commit message"
 ```
 
 ---
 
-## 🏁 Flag
+##  Flag
 ```txt
 picoCTF{1mp3rs0n4t4_g17_345y_06835333}
 ```

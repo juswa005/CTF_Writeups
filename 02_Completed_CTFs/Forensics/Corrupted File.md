@@ -57,6 +57,11 @@ after inspecting the file using ghex tool, it seems like it is in JFIF file form
 1. **Step 1:** at first i tried changing the whole file header into the JPEG format but no luck in there.
 2. **Step 2:** I then search for the magic bytes of JFIF file, and boom all of a sudden the file is fixed and in the image there is a flag.
 
+## Alternative solution using hexedit
+```bash
+[amiel@kali-ctf Downloads]> mv file file.jfif #rename it first to the proper format
+[amiel@kali-ctf Downloads]> hexedit file.jfif #use this to edit the header, after that click F2 to save and ctrl + x top save and exit
+```
 ---
 
 ##  Flag
